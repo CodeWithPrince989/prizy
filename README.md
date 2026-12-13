@@ -2,20 +2,6 @@
 
 A premium dark-themed food delivery app built with React Native and Expo SDK 58.
 
-<p align="center">
-  <a href="https://x.com/jaaaani404/status/2057963077577146451?s=20">
-    <img
-      src="https://github.com/user-attachments/assets/b9ec2640-9634-4c8b-8164-0d79f0c38991"
-      alt="Prizy app screens — click to watch demo"
-      width="100%"
-    />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://x.com/jaaaani404/status/2057963077577146451?s=20">▶ Watch the demo video</a>
-</p>
-
 ---
 
 ## Tech Stack
